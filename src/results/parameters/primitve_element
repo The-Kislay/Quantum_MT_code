@@ -1,0 +1,84 @@
+base) dell@dell-Precision-7920-Tower:~/Desktop/Kislaya/Qtm_MT_search/src$ magma factor_field_vs.m 
+Magma V2.28-6     Thu Jun 18 2026 22:50:40 on dell-Precision-7920-Tower [Seed = 1063353749]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "factor_field_vs.m"
+Factoring x^16 - 1 over GF(3): 7 irreducible factors
+----------------------------------------
+Factor 1 / 7
+  Polynomial: y + 1
+  Degree    : 1
+  Reciprocal: y + 1
+  Self-reciprocal: true
+  Field size: 3 (i.e. 3^1)
+  Defining polynomial for extension Ff: y + 1
+  Generator (Ff.1) coefficient vector (low->high): [ 1 ]
+  Generator representative in Fq[y]: 1
+  Minimal polynomial (over GF(3)): y + 1
+----------------------------------------
+Factor 2 / 7
+  Polynomial: y + 2
+  Degree    : 1
+  Reciprocal: y + 2
+  Self-reciprocal: true
+  Field size: 3 (i.e. 3^1)
+  Defining polynomial for extension Ff: y + 2
+  Generator (Ff.1) coefficient vector (low->high): [ 1 ]
+  Generator representative in Fq[y]: 1
+  Minimal polynomial (over GF(3)): y + 2
+----------------------------------------
+Factor 3 / 7
+  Polynomial: y^2 + 1
+  Degree    : 2
+  Reciprocal: y^2 + 1
+  Self-reciprocal: true
+  Field size: 9 (i.e. 3^2)
+  Defining polynomial for extension Ff: y^2 + 1
+  Generator (Ff.1) coefficient vector (low->high): [ 0, 1 ]
+  Generator representative in Fq[y]: y
+  Minimal polynomial (over GF(3)): y^2 + 1
+----------------------------------------
+Factor 4 / 7
+  Polynomial: y^2 + y + 2
+  Degree    : 2
+  Reciprocal: y^2 + 2*y + 2
+  Self-reciprocal: false
+  Field size: 9 (i.e. 3^2)
+  Defining polynomial for extension Ff: y^2 + y + 2
+  Generator (Ff.1) coefficient vector (low->high): [ 0, 1 ]
+  Generator representative in Fq[y]: y
+  Minimal polynomial (over GF(3)): y^2 + y + 2
+----------------------------------------
+Factor 5 / 7
+  Polynomial: y^2 + 2*y + 2
+  Degree    : 2
+  Reciprocal: y^2 + y + 2
+  Self-reciprocal: false
+  Field size: 9 (i.e. 3^2)
+  Defining polynomial for extension Ff: y^2 + 2*y + 2
+  Generator (Ff.1) coefficient vector (low->high): [ 0, 1 ]
+  Generator representative in Fq[y]: y
+  Minimal polynomial (over GF(3)): y^2 + 2*y + 2
+----------------------------------------
+Factor 6 / 7
+  Polynomial: y^4 + y^2 + 2
+  Degree    : 4
+  Reciprocal: y^4 + 2*y^2 + 2
+  Self-reciprocal: false
+  Field size: 81 (i.e. 3^4)
+  Defining polynomial for extension Ff: y^4 + y^2 + 2
+  Generator (Ff.1) coefficient vector (low->high): [ 0, 1, 0, 0 ]
+  Generator representative in Fq[y]: y
+  Minimal polynomial (over GF(3)): y^4 + y^2 + 2
+----------------------------------------
+Factor 7 / 7
+  Polynomial: y^4 + 2*y^2 + 2
+  Degree    : 4
+  Reciprocal: y^4 + y^2 + 2
+  Self-reciprocal: false
+  Field size: 81 (i.e. 3^4)
+  Defining polynomial for extension Ff: y^4 + 2*y^2 + 2
+  Generator (Ff.1) coefficient vector (low->high): [ 0, 1, 0, 0 ]
+  Generator representative in Fq[y]: y
+  Minimal polynomial (over GF(3)): y^4 + 2*y^2 + 2
+----------------------------------------

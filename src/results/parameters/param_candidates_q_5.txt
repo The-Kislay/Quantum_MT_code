@@ -1,0 +1,1232 @@
+3-block MT parameter candidates
+q=5  ell=3  m_max=60  sum_max=60  min_k_f=2
+===============================================================================\
+=
+
+M_LIST=[ 1, 6, 6 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=13
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 6, 6 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=13
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 6, 6 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=13
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 8, 8 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=17
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+
+M_LIST=[ 1, 8, 8 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=17
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 8, 8 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=17
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 12, 12 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=25
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 12, 12 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=25
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 12, 12 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=25
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 14, 14 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=29
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + 2*x^5 + 4*x^4 + 3*x^3 + x^2 + 2*x + 4 6     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^6 + 3*x^5 + 4*x^4 + 2*x^3 + x^2 + 3*x + 4 6     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+
+M_LIST=[ 1, 14, 14 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=29
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + 2*x^5 + 4*x^4 + 3*x^3 + x^2 + 2*x + 4 6     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^6 + 3*x^5 + 4*x^4 + 2*x^3 + x^2 + 3*x + 4 6     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 14, 14 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=29
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + x^5 + x^4 + x^3 + x^2 + x + 1 6     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^6 + 4*x^5 + x^4 + 4*x^3 + x^2 + 4*x + 1 6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 16, 16 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=33
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+
+M_LIST=[ 1, 16, 16 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=33
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 16, 16 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=33
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 18, 18 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=37
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x^6 + 2*x^3 + 4                     6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^3 + 4                     6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 18, 18 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=37
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x^6 + 2*x^3 + 4                     6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^3 + 4                     6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 18, 18 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=37
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + x^3 + 1                       6     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+  x^6 + 4*x^3 + 1                     6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 22, 22 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=45
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^5 + 3*x^4 + x^3 + 3*x^2 + 3*x + 3 5     2     [ 0, 1, 1 ]
+  x^5 + 4*x^4 + x^3 + 3*x^2 + x + 3   5     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^5 + x^4 + x^3 + 2*x^2 + x + 2     5     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^5 + 2*x^4 + x^3 + 2*x^2 + 3*x + 2 5     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 22, 22 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=45
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^5 + 3*x^4 + x^3 + 3*x^2 + 3*x + 3 5     2     [ 0, 1, 1 ]
+  x^5 + 4*x^4 + x^3 + 3*x^2 + x + 3   5     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^5 + x^4 + x^3 + 2*x^2 + x + 2     5     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^5 + 2*x^4 + x^3 + 2*x^2 + 3*x + 2 5     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 22, 22 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=45
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^5 + 4*x^4 + 4*x^3 + x^2 + 3*x + 4 5     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x^5 + 3*x^4 + 4*x^3 + 4*x^2 + x + 1 5     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^5 + x^4 + 4*x^3 + 4*x^2 + 3*x + 1 5     2     [ 0, 1, 1 ]
+  x^5 + 2*x^4 + 4*x^3 + x^2 + x + 4   5     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 24, 24 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=49
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 24, 24 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=49
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 24, 24 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=49
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 26, 26 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=53
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 4*x^3 + 4*x^2 + x + 1         4     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^4 + 2*x^3 + x^2 + 3*x + 1         4     2     [ 0, 1, 1 ]
+  x^4 + x^3 + 4*x + 1                 4     2     [ 0, 1, 1 ]
+  x^4 + 3*x^3 + x^2 + 2*x + 1         4     2     [ 0, 1, 1 ]
+  x^4 + x^3 + 4*x^2 + 4*x + 1         4     2     [ 0, 1, 1 ]
+  x^4 + 4*x^3 + x + 1                 4     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+
+M_LIST=[ 1, 26, 26 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=53
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 4*x^3 + 4*x^2 + x + 1         4     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^4 + 2*x^3 + x^2 + 3*x + 1         4     2     [ 0, 1, 1 ]
+  x^4 + x^3 + 4*x + 1                 4     2     [ 0, 1, 1 ]
+  x^4 + 3*x^3 + x^2 + 2*x + 1         4     2     [ 0, 1, 1 ]
+  x^4 + x^3 + 4*x^2 + 4*x + 1         4     2     [ 0, 1, 1 ]
+  x^4 + 4*x^3 + x + 1                 4     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 26, 26 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=53
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^4 + 2*x^3 + x^2 + 2*x + 1         4     2     [ 0, 1, 1 ]
+  x^4 + 2*x^3 + 2*x + 1               4     2     [ 0, 1, 1 ]
+  x^4 + 4*x^3 + 4*x^2 + 4*x + 1       4     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x^4 + 3*x^3 + x^2 + 3*x + 1         4     2     [ 0, 1, 1 ]
+  x^4 + x^3 + 4*x^2 + x + 1           4     2     [ 0, 1, 1 ]
+  x^4 + 3*x^3 + 3*x + 1               4     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 28, 28 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=57
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^6 + 4*x^5 + x^4 + 4*x^3 + x^2 + 4*x + 1 6     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^6 + x^5 + x^4 + x^3 + x^2 + x + 1 6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^5 + 4*x^4 + 2*x^3 + x^2 + 3*x + 4 6     2     [ 0, 1, 1 ]
+  x^6 + 2*x^5 + 4*x^4 + 3*x^3 + x^2 + 2*x + 4 6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 28, 28 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=57
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^6 + 4*x^5 + x^4 + 4*x^3 + x^2 + 4*x + 1 6     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^6 + x^5 + x^4 + x^3 + x^2 + x + 1 6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^5 + 4*x^4 + 2*x^3 + x^2 + 3*x + 4 6     2     [ 0, 1, 1 ]
+  x^6 + 2*x^5 + 4*x^4 + 3*x^3 + x^2 + 2*x + 4 6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 28, 28 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=57
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^6 + 4*x^5 + x^4 + 4*x^3 + x^2 + 4*x + 1 6     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x^6 + x^5 + x^4 + x^3 + x^2 + x + 1 6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^5 + 4*x^4 + 2*x^3 + x^2 + 3*x + 4 6     2     [ 0, 1, 1 ]
+  x^6 + 2*x^5 + 4*x^4 + 3*x^3 + x^2 + 2*x + 4 6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 8, 8 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=18
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 8, 8 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=18
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 8, 8 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=18
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+
+M_LIST=[ 2, 12, 12 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=26
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 12, 12 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=26
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 12, 12 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=26
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 16, 16 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=34
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 16, 16 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=34
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 16, 16 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=34
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+
+M_LIST=[ 2, 24, 24 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=50
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 24, 24 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=50
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 24, 24 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=50
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 28, 28 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=58
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + x^5 + 4*x^4 + 3*x^3 + 2*x^2 + 4*x + 2 6     2     [ 0, 1, 1 ]
+  x^6 + 2*x^5 + x^4 + 4*x^3 + 2*x^2 + 3*x + 3 6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^5 + x^4 + x^3 + 2*x^2 + 2*x + 3 6     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^6 + 4*x^5 + 4*x^4 + 2*x^3 + 2*x^2 + x + 2 6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 28, 28 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=58
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + x^5 + 4*x^4 + 3*x^3 + 2*x^2 + 4*x + 2 6     2     [ 0, 1, 1 ]
+  x^6 + 2*x^5 + x^4 + 4*x^3 + 2*x^2 + 3*x + 3 6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^5 + x^4 + x^3 + 2*x^2 + 2*x + 3 6     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x^6 + 4*x^5 + 4*x^4 + 2*x^3 + 2*x^2 + x + 2 6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 2, 28, 28 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=58
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^6 + 4*x^5 + x^4 + 4*x^3 + x^2 + 4*x + 1 6     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^6 + x^5 + x^4 + x^3 + x^2 + x + 1 6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^5 + 4*x^4 + 2*x^3 + x^2 + 3*x + 4 6     2     [ 0, 1, 1 ]
+  x^6 + 2*x^5 + 4*x^4 + 3*x^3 + x^2 + 2*x + 4 6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 6, 6 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=15
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 4                       2     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 6, 6 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=15
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 4                       2     3     [ 1, 1, 1 ]
+
+M_LIST=[ 3, 6, 6 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=15
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     3     [ 1, 1, 1 ]
+
+M_LIST=[ 3, 12, 12 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=27
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 3*x + 4                       2     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 12, 12 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=27
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 4                       2     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 12, 12 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=27
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 18, 18 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=39
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 3*x + 4                       2     3     [ 1, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x^6 + 2*x^3 + 4                     6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^3 + 4                     6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 18, 18 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=39
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 4                       2     3     [ 1, 1, 1 ]
+  x^6 + 2*x^3 + 4                     6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^3 + 4                     6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 18, 18 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=39
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + x^3 + 1                       6     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     3     [ 1, 1, 1 ]
+  x^6 + 4*x^3 + 1                     6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 24, 24 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=51
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     3     [ 1, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 24, 24 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=51
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     3     [ 1, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 24, 24 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=51
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     3     [ 1, 1, 1 ]
+
+M_LIST=[ 4, 8, 8 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=20
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     3     [ 1, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+
+M_LIST=[ 4, 8, 8 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=20
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     3     [ 1, 1, 1 ]
+
+M_LIST=[ 4, 8, 8 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=20
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 4, 16, 16 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=36
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     3     [ 1, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 4, 16, 16 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=36
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     3     [ 1, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 4, 16, 16 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=36
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 4, 24, 24 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=52
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     3     [ 1, 1, 1 ]
+  x^4 + x^2 + 2                       4     2     [ 0, 1, 1 ]
+  x^4 + 3*x^2 + 3                     4     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+  x^4 + 2*x^2 + 3                     4     2     [ 0, 1, 1 ]
+  x^4 + 4*x^2 + 2                     4     2     [ 0, 1, 1 ]
+
+M_LIST=[ 4, 24, 24 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=52
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x^4 + x^2 + 2                       4     2     [ 0, 1, 1 ]
+  x^4 + 3*x^2 + 3                     4     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     3     [ 1, 1, 1 ]
+  x^4 + 2*x^2 + 3                     4     2     [ 0, 1, 1 ]
+  x^4 + 4*x^2 + 2                     4     2     [ 0, 1, 1 ]
+
+M_LIST=[ 4, 24, 24 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=52
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 6, 12, 12 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=30
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     3     [ 1, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     3     [ 1, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 6, 12, 12 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=30
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 3                       2     3     [ 1, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     3     [ 1, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 6, 12, 12 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=30
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 3*x + 4                       2     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 4                       2     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 6, 24, 24 ]  LAMBDA_LIST=[ 2, 1, 1 ]  n_half=54
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     3     [ 1, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 6, 24, 24 ]  LAMBDA_LIST=[ 3, 1, 1 ]  n_half=54
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     3     [ 1, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     3     [ 1, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 6, 24, 24 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=54
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     3     [ 1, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     2     [ 0, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x^2 + 3*x + 4                       2     3     [ 1, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^2 + x + 2                         2     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 7, 14, 14 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=35
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + 2*x^5 + 4*x^4 + 3*x^3 + x^2 + 2*x + 4 6     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^6 + 3*x^5 + 4*x^4 + 2*x^3 + x^2 + 3*x + 4 6     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 7, 14, 14 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=35
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + 2*x^5 + 4*x^4 + 3*x^3 + x^2 + 2*x + 4 6     3     [ 1, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^6 + 3*x^5 + 4*x^4 + 2*x^3 + x^2 + 3*x + 4 6     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+
+M_LIST=[ 7, 14, 14 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=35
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + x^5 + x^4 + x^3 + x^2 + x + 1 6     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x^6 + 4*x^5 + x^4 + 4*x^3 + x^2 + 4*x + 1 6     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 8, 16, 16 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=40
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^8 + 2                             8     2     [ 0, 1, 1 ]
+  x^8 + 3                             8     3     [ 1, 1, 1 ]
+
+M_LIST=[ 8, 16, 16 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=40
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^8 + 2                             8     3     [ 1, 1, 1 ]
+  x^8 + 3                             8     2     [ 0, 1, 1 ]
+
+M_LIST=[ 8, 16, 16 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=40
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     3     [ 1, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     3     [ 1, 1, 1 ]
+  x^2 + 3                             2     2     [ 0, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 9, 18, 18 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=45
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^2 + 2*x + 4                       2     3     [ 1, 1, 1 ]
+  x^6 + 2*x^3 + 4                     6     2     [ 0, 1, 1 ]
+  x^6 + 3*x^3 + 4                     6     3     [ 1, 1, 1 ]
+
+M_LIST=[ 9, 18, 18 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=45
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 3*x + 4                       2     3     [ 1, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x^6 + 2*x^3 + 4                     6     3     [ 1, 1, 1 ]
+  x^6 + 3*x^3 + 4                     6     2     [ 0, 1, 1 ]
+
+M_LIST=[ 9, 18, 18 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=45
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^6 + x^3 + 1                       6     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 1                       2     3     [ 1, 1, 1 ]
+  x^6 + 4*x^3 + 1                     6     3     [ 1, 1, 1 ]
+
+M_LIST=[ 11, 22, 22 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=55
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^5 + 3*x^4 + x^3 + 3*x^2 + 3*x + 3 5     2     [ 0, 1, 1 ]
+  x^5 + 4*x^4 + x^3 + 3*x^2 + x + 3   5     2     [ 0, 1, 1 ]
+  x + 2                               1     3     [ 1, 1, 1 ]
+  x^5 + x^4 + x^3 + 2*x^2 + x + 2     5     3     [ 1, 1, 1 ]
+  x^5 + 2*x^4 + x^3 + 2*x^2 + 3*x + 2 5     3     [ 1, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+
+M_LIST=[ 11, 22, 22 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=55
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^5 + 3*x^4 + x^3 + 3*x^2 + 3*x + 3 5     3     [ 1, 1, 1 ]
+  x^5 + 4*x^4 + x^3 + 3*x^2 + x + 3   5     3     [ 1, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^5 + x^4 + x^3 + 2*x^2 + x + 2     5     2     [ 0, 1, 1 ]
+  x + 3                               1     3     [ 1, 1, 1 ]
+  x^5 + 2*x^4 + x^3 + 2*x^2 + 3*x + 2 5     2     [ 0, 1, 1 ]
+
+M_LIST=[ 11, 22, 22 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=55
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^5 + 4*x^4 + 4*x^3 + x^2 + 3*x + 4 5     2     [ 0, 1, 1 ]
+  x + 1                               1     3     [ 1, 1, 1 ]
+  x^5 + 3*x^4 + 4*x^3 + 4*x^2 + x + 1 5     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x^5 + x^4 + 4*x^3 + 4*x^2 + 3*x + 1 5     3     [ 1, 1, 1 ]
+  x^5 + 2*x^4 + 4*x^3 + x^2 + x + 4   5     2     [ 0, 1, 1 ]
+
+M_LIST=[ 12, 24, 24 ]  LAMBDA_LIST=[ 2, 4, 4 ]  n_half=60
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     2     [ 0, 1, 1 ]
+  x^4 + x^2 + 2                       4     3     [ 1, 1, 1 ]
+  x^4 + 3*x^2 + 3                     4     2     [ 0, 1, 1 ]
+  x^4 + 2                             4     3     [ 1, 1, 1 ]
+  x^4 + 2*x^2 + 3                     4     2     [ 0, 1, 1 ]
+  x^4 + 4*x^2 + 2                     4     3     [ 1, 1, 1 ]
+
+M_LIST=[ 12, 24, 24 ]  LAMBDA_LIST=[ 3, 4, 4 ]  n_half=60
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^4 + 3                             4     3     [ 1, 1, 1 ]
+  x^4 + 3*x^2 + 3                     4     3     [ 1, 1, 1 ]
+  x^4 + x^2 + 2                       4     2     [ 0, 1, 1 ]
+  x^4 + 2*x^2 + 3                     4     3     [ 1, 1, 1 ]
+  x^4 + 2                             4     2     [ 0, 1, 1 ]
+  x^4 + 4*x^2 + 2                     4     2     [ 0, 1, 1 ]
+
+M_LIST=[ 12, 24, 24 ]  LAMBDA_LIST=[ 4, 1, 1 ]  n_half=60
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x^2 + 2*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 2                               1     2     [ 0, 1, 1 ]
+  x^2 + 2                             2     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 3                       2     3     [ 1, 1, 1 ]
+  x^2 + x + 1                         2     2     [ 0, 1, 1 ]
+  x^2 + 4*x + 2                       2     3     [ 1, 1, 1 ]
+  x^2 + 3                             2     3     [ 1, 1, 1 ]
+  x^2 + 3*x + 4                       2     2     [ 0, 1, 1 ]
+  x + 3                               1     2     [ 0, 1, 1 ]
+  x^2 + x + 2                         2     3     [ 1, 1, 1 ]
+  x + 4                               1     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + 2*x + 3                       2     3     [ 1, 1, 1 ]
+  x^2 + 4*x + 1                       2     2     [ 0, 1, 1 ]
+
+===============================================================================\
+=
+Unique M_LISTs (29 total, for at least one lambda):
+  [ 1, 6, 6 ]                qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 1, 8, 8 ]                qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 1, 12, 12 ]              qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 1, 14, 14 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 1, 16, 16 ]              qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 1, 18, 18 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 1, 22, 22 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 1, 24, 24 ]              qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 1, 26, 26 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 1, 28, 28 ]              qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 2, 8, 8 ]                qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 2, 12, 12 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 2, 16, 16 ]              qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 2, 24, 24 ]              qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 2, 28, 28 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 3, 6, 6 ]                qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 3, 12, 12 ]              qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 3, 18, 18 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 3, 24, 24 ]              qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 4, 8, 8 ]                qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 4, 16, 16 ]              qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 4, 24, 24 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 6, 12, 12 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 6, 24, 24 ]              qualifying lambdas: [
+[ 2, 1, 1 ],
+[ 3, 1, 1 ],
+[ 4, 1, 1 ]
+]
+  [ 7, 14, 14 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 8, 16, 16 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 9, 18, 18 ]              qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 11, 22, 22 ]             qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]
+  [ 12, 24, 24 ]             qualifying lambdas: [
+[ 2, 4, 4 ],
+[ 3, 4, 4 ],
+[ 4, 1, 1 ]
+]

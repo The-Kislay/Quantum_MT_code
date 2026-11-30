@@ -1,0 +1,240 @@
+3-block MT parameter candidates
+q=4  ell=3  m_max=60  sum_max=60  min_k_f=2
+===============================================================================\
+=
+
+M_LIST=[ 1, 9, 9 ]  LAMBDA_LIST=[ Fq.1, 1, 1 ]  n_half=19
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     2     [ 0, 1, 1 ]
+  x + $.1                             1     3     [ 1, 1, 1 ]
+  x^3 + $.1^2                         3     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^3 + $.1                           3     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 9, 9 ]  LAMBDA_LIST=[ Fq.1^2, 1, 1 ]  n_half=19
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     3     [ 1, 1, 1 ]
+  x + $.1                             1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2                         3     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^3 + $.1                           3     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 15, 15 ]  LAMBDA_LIST=[ Fq.1, 1, 1 ]  n_half=31
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     2     [ 0, 1, 1 ]
+  x^2 + $.1^2*x + $.1^2               2     2     [ 0, 1, 1 ]
+  x + $.1                             1     3     [ 1, 1, 1 ]
+  x^2 + $.1^2*x + 1                   2     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + $.1*x + $.1                   2     2     [ 0, 1, 1 ]
+  x^2 + x + $.1^2                     2     2     [ 0, 1, 1 ]
+  x^2 + $.1*x + 1                     2     2     [ 0, 1, 1 ]
+  x^2 + x + $.1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 15, 15 ]  LAMBDA_LIST=[ Fq.1^2, 1, 1 ]  n_half=31
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     3     [ 1, 1, 1 ]
+  x^2 + $.1^2*x + $.1^2               2     2     [ 0, 1, 1 ]
+  x + $.1                             1     2     [ 0, 1, 1 ]
+  x^2 + $.1^2*x + 1                   2     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + $.1*x + $.1                   2     2     [ 0, 1, 1 ]
+  x^2 + x + $.1^2                     2     2     [ 0, 1, 1 ]
+  x^2 + $.1*x + 1                     2     2     [ 0, 1, 1 ]
+  x^2 + x + $.1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 21, 21 ]  LAMBDA_LIST=[ Fq.1, 1, 1 ]  n_half=43
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     2     [ 0, 1, 1 ]
+  x^3 + x^2 + 1                       3     2     [ 0, 1, 1 ]
+  x + $.1                             1     3     [ 1, 1, 1 ]
+  x^3 + $.1^2*x + 1                   3     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2*x^2 + 1                 3     2     [ 0, 1, 1 ]
+  x^3 + $.1*x + 1                     3     2     [ 0, 1, 1 ]
+  x^3 + x + 1                         3     2     [ 0, 1, 1 ]
+  x^3 + $.1*x^2 + 1                   3     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 21, 21 ]  LAMBDA_LIST=[ Fq.1^2, 1, 1 ]  n_half=43
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     3     [ 1, 1, 1 ]
+  x^3 + x^2 + 1                       3     2     [ 0, 1, 1 ]
+  x + $.1                             1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2*x + 1                   3     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2*x^2 + 1                 3     2     [ 0, 1, 1 ]
+  x^3 + $.1*x + 1                     3     2     [ 0, 1, 1 ]
+  x^3 + x + 1                         3     2     [ 0, 1, 1 ]
+  x^3 + $.1*x^2 + 1                   3     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 27, 27 ]  LAMBDA_LIST=[ Fq.1, 1, 1 ]  n_half=55
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     2     [ 0, 1, 1 ]
+  x^9 + $.1                           9     2     [ 0, 1, 1 ]
+  x + $.1                             1     3     [ 1, 1, 1 ]
+  x^3 + $.1^2                         3     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^9 + $.1^2                         9     2     [ 0, 1, 1 ]
+  x^3 + $.1                           3     2     [ 0, 1, 1 ]
+
+M_LIST=[ 1, 27, 27 ]  LAMBDA_LIST=[ Fq.1^2, 1, 1 ]  n_half=55
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     3     [ 1, 1, 1 ]
+  x^9 + $.1                           9     2     [ 0, 1, 1 ]
+  x + $.1                             1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2                         3     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^9 + $.1^2                         9     2     [ 0, 1, 1 ]
+  x^3 + $.1                           3     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 9, 9 ]  LAMBDA_LIST=[ Fq.1, 1, 1 ]  n_half=21
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     2     [ 0, 1, 1 ]
+  x + $.1                             1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2                         3     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^3 + $.1                           3     3     [ 1, 1, 1 ]
+
+M_LIST=[ 3, 9, 9 ]  LAMBDA_LIST=[ Fq.1^2, 1, 1 ]  n_half=21
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     2     [ 0, 1, 1 ]
+  x + $.1                             1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2                         3     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^3 + $.1                           3     2     [ 0, 1, 1 ]
+
+M_LIST=[ 3, 27, 27 ]  LAMBDA_LIST=[ Fq.1, 1, 1 ]  n_half=57
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     2     [ 0, 1, 1 ]
+  x^9 + $.1                           9     2     [ 0, 1, 1 ]
+  x + $.1                             1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2                         3     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^9 + $.1^2                         9     2     [ 0, 1, 1 ]
+  x^3 + $.1                           3     3     [ 1, 1, 1 ]
+
+M_LIST=[ 3, 27, 27 ]  LAMBDA_LIST=[ Fq.1^2, 1, 1 ]  n_half=57
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     2     [ 0, 1, 1 ]
+  x^9 + $.1                           9     2     [ 0, 1, 1 ]
+  x + $.1                             1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2                         3     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^9 + $.1^2                         9     2     [ 0, 1, 1 ]
+  x^3 + $.1                           3     2     [ 0, 1, 1 ]
+
+M_LIST=[ 5, 15, 15 ]  LAMBDA_LIST=[ Fq.1, 1, 1 ]  n_half=35
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     3     [ 1, 1, 1 ]
+  x^2 + $.1^2*x + $.1^2               2     2     [ 0, 1, 1 ]
+  x + $.1                             1     2     [ 0, 1, 1 ]
+  x^2 + $.1^2*x + 1                   2     2     [ 0, 1, 1 ]
+  x^2 + $.1*x + $.1                   2     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + x + $.1^2                     2     2     [ 0, 1, 1 ]
+  x^2 + $.1*x + 1                     2     2     [ 0, 1, 1 ]
+  x^2 + x + $.1                       2     3     [ 1, 1, 1 ]
+
+M_LIST=[ 5, 15, 15 ]  LAMBDA_LIST=[ Fq.1^2, 1, 1 ]  n_half=35
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     2     [ 0, 1, 1 ]
+  x^2 + $.1^2*x + $.1^2               2     3     [ 1, 1, 1 ]
+  x + $.1                             1     3     [ 1, 1, 1 ]
+  x^2 + $.1^2*x + 1                   2     2     [ 0, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^2 + $.1*x + $.1                   2     2     [ 0, 1, 1 ]
+  x^2 + x + $.1^2                     2     3     [ 1, 1, 1 ]
+  x^2 + $.1*x + 1                     2     2     [ 0, 1, 1 ]
+  x^2 + x + $.1                       2     2     [ 0, 1, 1 ]
+
+M_LIST=[ 7, 21, 21 ]  LAMBDA_LIST=[ Fq.1, 1, 1 ]  n_half=49
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     2     [ 0, 1, 1 ]
+  x^3 + x^2 + 1                       3     2     [ 0, 1, 1 ]
+  x + $.1                             1     3     [ 1, 1, 1 ]
+  x^3 + $.1^2*x + 1                   3     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2*x^2 + 1                 3     2     [ 0, 1, 1 ]
+  x^3 + $.1*x + 1                     3     2     [ 0, 1, 1 ]
+  x^3 + $.1*x^2 + 1                   3     3     [ 1, 1, 1 ]
+  x^3 + x + 1                         3     2     [ 0, 1, 1 ]
+
+M_LIST=[ 7, 21, 21 ]  LAMBDA_LIST=[ Fq.1^2, 1, 1 ]  n_half=49
+  SCR factors : [ Computed in main script ]
+  CR pairs    : []
+  Factor                              deg   k_f   eps_half
+  x + $.1^2                           1     3     [ 1, 1, 1 ]
+  x^3 + x^2 + 1                       3     2     [ 0, 1, 1 ]
+  x + $.1                             1     2     [ 0, 1, 1 ]
+  x^3 + $.1^2*x + 1                   3     2     [ 0, 1, 1 ]
+  x^3 + $.1^2*x^2 + 1                 3     3     [ 1, 1, 1 ]
+  x + 1                               1     2     [ 0, 1, 1 ]
+  x^3 + $.1*x + 1                     3     3     [ 1, 1, 1 ]
+  x^3 + x + 1                         3     2     [ 0, 1, 1 ]
+  x^3 + $.1*x^2 + 1                   3     2     [ 0, 1, 1 ]
+
+===============================================================================\
+=
+Unique M_LISTs (8 total, for at least one lambda):
+  [ 1, 9, 9 ]                qualifying lambdas: [
+[ Fq.1, 1, 1 ],
+[ Fq.1^2, 1, 1 ]
+]
+  [ 1, 15, 15 ]              qualifying lambdas: [
+[ Fq.1, 1, 1 ],
+[ Fq.1^2, 1, 1 ]
+]
+  [ 1, 21, 21 ]              qualifying lambdas: [
+[ Fq.1, 1, 1 ],
+[ Fq.1^2, 1, 1 ]
+]
+  [ 1, 27, 27 ]              qualifying lambdas: [
+[ Fq.1, 1, 1 ],
+[ Fq.1^2, 1, 1 ]
+]
+  [ 3, 9, 9 ]                qualifying lambdas: [
+[ Fq.1, 1, 1 ],
+[ Fq.1^2, 1, 1 ]
+]
+  [ 3, 27, 27 ]              qualifying lambdas: [
+[ Fq.1, 1, 1 ],
+[ Fq.1^2, 1, 1 ]
+]
+  [ 5, 15, 15 ]              qualifying lambdas: [
+[ Fq.1, 1, 1 ],
+[ Fq.1^2, 1, 1 ]
+]
+  [ 7, 21, 21 ]              qualifying lambdas: [
+[ Fq.1, 1, 1 ],
+[ Fq.1^2, 1, 1 ]
+]
