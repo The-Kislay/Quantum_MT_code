@@ -311,21 +311,20 @@ cd src
 mkdir -p results/logs
 
 # Choose the search driver after editing its configuration.
-magma -b main1.m </dev/null > results/logs/main1.log 2>&1
-magma -b main2.m </dev/null > results/logs/main2.log 2>&1
+magma main1.m
+magma main2.m
 
 # Parameter search and validation utilities (run individually as needed).
-magma -b param_search.m </dev/null > results/logs/param_search.log 2>&1
-magma -b validate/validate.m </dev/null > results/logs/validate.log 2>&1
-magma -b validate/validate1.m </dev/null > results/logs/validate1.log 2>&1
-magma -b validate/validate2.m </dev/null > results/logs/validate2.log 2>&1
-magma -b validate/validate_new.m </dev/null > results/logs/validate_new.log 2>&1
+magma param_search.m
+magma validate/validate.m
+magma validate/validate1.m
+magma validate/validate2.m
+magma validate/validate_new.m
 ```
-
-`-b` suppresses the banner; redirecting stdin from `/dev/null` lets the process finish after loading the script. See the [Magma command-line documentation](https://magma.maths.usyd.edu.au/magma/handbook/text/47). To use a fixed random seed, for example:
+To use a fixed random seed cosnider an example:
 
 ```bash
-magma -b -S 12345 main1.m </dev/null > results/logs/main1_seed12345.log 2>&1
+magma -S 12345 main1.m
 ```
 
 Saved duplicate signatures still affect repeated runs with the same seed. Preserve or separately archive the corresponding state files when comparing experiments. Internal result files use `PrintFile`, so rerunning a driver can append rows and headers to existing files.
